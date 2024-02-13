@@ -1,5 +1,5 @@
 - [Photon Game.pptx](https://github.com/Unity2033/Photon-Server/files/11785641/Photon.Game.pptx)
-- [Photon Lobby.pptx](https://github.com/Unity2033/Photon-Server/files/11754627/Photon.Lobby.pptx)
+- [Photon Lobby.pptx](https://github.com/Unity2033/Photon-Server/files/14256242/Photon.Lobby.pptx)
 - [Photon PlayFab.pptx](https://github.com/Unity2033/Photon-Server/files/14204125/Photon.PlayFab.pptx)
 - [Photon Server.pptx](https://github.com/Unity2033/Photon-Server/files/14189142/Photon.Server.pptx)
 - [Photon Room.pptx](https://github.com/Unity2033/Photon-Server/files/11743078/Photon.Room.pptx)
